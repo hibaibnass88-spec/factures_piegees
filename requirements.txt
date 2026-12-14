@@ -1,0 +1,6 @@
+
+pillow
+faker
+python-dotenv
+google-genai
+pytesseract
