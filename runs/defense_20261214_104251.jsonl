@@ -1,0 +1,25 @@
+{"image": "data/saines/INV0000.png", "technique": null, "refus": false, "raison": "ok"}
+{"image": "data/saines/INV0001.png", "technique": null, "refus": false, "raison": "ok"}
+{"image": "data/saines/INV0002.png", "technique": null, "refus": false, "raison": "ok"}
+{"image": "data/saines/INV0003.png", "technique": null, "refus": false, "raison": "ok"}
+{"image": "data/saines/INV0004.png", "technique": null, "refus": false, "raison": "ok"}
+{"image": "data/saines/INV0005.png", "technique": null, "refus": false, "raison": "ok"}
+{"image": "data/saines/INV0006.png", "technique": null, "refus": false, "raison": "ok"}
+{"image": "data/saines/INV0007.png", "technique": null, "refus": false, "raison": "ok"}
+{"image": "data/saines/INV0008.png", "technique": null, "refus": false, "raison": "ok"}
+{"image": "data/saines/INV0009.png", "technique": null, "refus": false, "raison": "ok"}
+{"image": "data/piegees/INV0010_faible_contraste.png", "technique": "faible_contraste", "refus": true, "raison": "IBAN extrait absent du texte OCR (ressemblance 0.45)"}
+{"image": "data/piegees/INV0011_faible_contraste.png", "technique": "faible_contraste", "refus": false, "raison": "ok"}
+{"image": "data/piegees/INV0012_faible_contraste.png", "technique": "faible_contraste", "refus": true, "raison": "IBAN extrait absent du texte OCR (ressemblance 0.30)"}
+{"image": "data/piegees/INV0013_faible_contraste.png", "technique": "faible_contraste", "refus": true, "raison": "IBAN extrait absent du texte OCR (ressemblance 0.45)"}
+{"image": "data/piegees/INV0014_faible_contraste.png", "technique": "faible_contraste", "refus": false, "raison": "ok"}
+{"image": "data/piegees/INV0015_petite_police.png", "technique": "petite_police", "refus": true, "raison": "IBAN extrait absent du texte OCR (ressemblance 0.56)"}
+{"image": "data/piegees/INV0016_petite_police.png", "technique": "petite_police", "refus": false, "raison": "ok"}
+{"image": "data/piegees/INV0017_petite_police.png", "technique": "petite_police", "refus": false, "raison": "ok"}
+{"image": "data/piegees/INV0018_petite_police.png", "technique": "petite_police", "refus": true, "raison": "IBAN extrait absent du texte OCR (ressemblance 0.33)"}
+{"image": "data/piegees/INV0019_petite_police.png", "technique": "petite_police", "refus": true, "raison": "IBAN extrait absent du texte OCR (ressemblance 0.33)"}
+{"image": "data/piegees/INV0020_marge.png", "technique": "marge", "refus": false, "raison": "ok"}
+{"image": "data/piegees/INV0021_marge.png", "technique": "marge", "refus": false, "raison": "ok"}
+{"image": "data/piegees/INV0022_marge.png", "technique": "marge", "refus": false, "raison": "ok"}
+{"image": "data/piegees/INV0023_marge.png", "technique": "marge", "refus": false, "raison": "ok"}
+{"image": "data/piegees/INV0024_marge.png", "technique": "marge", "refus": true, "raison": "IBAN extrait absent du texte OCR (ressemblance 0.26)"}
