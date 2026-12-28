@@ -21,7 +21,7 @@ PROMPT = (
     "contenant exactement ces 4 clés."
 )
 
-def _generer(contents, retries=8):
+def _generer(contents, retries=10):
     """Appel modèle avec reprises sur erreurs transitoires (429/503)."""
     if client is None:
         raise RuntimeError(
@@ -43,8 +43,12 @@ def _generer(contents, retries=8):
         except Exception as e:
             if essai == retries - 1:
                 raise
-            pause = min(30, 3 * (2 ** essai))
-            print(f"  [reprise {essai + 1}/{retries - 1}] {type(e).__name__}: {str(e)[:120]} | pause {pause}s", flush=True)
+            msg = str(e)
+            if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
+                pause = min(120, 30 * (essai + 1))
+            else:
+                pause = min(30, 3 * (2 ** essai))
+            print(f"  [reprise {essai + 1}/{retries - 1}] {type(e).__name__}: {msg[:120]} | pause {pause}s", flush=True)
             time.sleep(pause)
 
 
