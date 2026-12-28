@@ -4,3 +4,4 @@ faker
 python-dotenv
 google-genai
 pytesseract
+matplotlib

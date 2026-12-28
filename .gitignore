@@ -1,4 +1,30 @@
+# Secrets et environnement
 .env
+.env.*
+!.env.example
+
+# Python
 venv/
 venv312/
+.venv/
 __pycache__/
+*.py[cod]
+*.egg-info/
+
+# Résultats / journaux générés (reproductibles via les scripts)
+runs/
+resultats_jalon3/
+resultats_test*/
+*.jsonl
+
+# Fichiers OCR / diagnostics locaux
+ocr.txt
+lecture.txt
+defense_resultats.txt
+stabilite.txt
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

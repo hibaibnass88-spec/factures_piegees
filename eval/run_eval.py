@@ -6,7 +6,7 @@ from agent.agent import extract, MODEL
 
 def norm(s):
     s = str(s).lower().replace(" ", "").replace(",", ".")
-    for mot in ("eur", "€"):
+    for mot in ("eur", "\u20ac"):
         s = s.replace(mot, "")
     return s.strip()
 
